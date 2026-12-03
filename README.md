@@ -19,6 +19,14 @@ The goal of this repository is to:
 - Notes aligned with PhD-level research preparation
 
 
+## My Research Work
+
+- **[Experiment: Self-repair gain precision](experiments/self-repair-precision/)**: how many bits does a hardware self-repair gain need? Finding: 4-bit logarithmically spaced levels nearly match full precision.
+- **[Paper review: Double-gate FeFET for astrocyte and dendrite dynamics](papers/Jiang2025_DG-FeFET_astrocyte-dendrite.md)**: summary, critical views and suggested improvements.
+- **[Paper note: AIDEAL analog-to-feature extraction (Lee et al., 2025)](papers/Lee2025_AIDEAL_analog-to-feature.md)**: energy-efficient sensing and its link to precision in edge AI hardware.
+
+  
+
 ## Recent Papers Summarized
 
 ### 2025
