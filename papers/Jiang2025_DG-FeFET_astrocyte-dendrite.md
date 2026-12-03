@@ -1,7 +1,7 @@
 # Paper Review: Double-Gate FeFET for Astrocyte and Dendrite Dynamics
 
 **Citation**
-Z. Jiang, A. N. M. N. Islam, Z. Han, Z. Zhao, F. Müller, J. Duan, H. Mulaosmanovic, S. Dünkel, S. Beyer, S. Dutta, V. Narayanan, T. Kämpfe, S. G. Cardwell, F. Chance, A. Sengupta, and K. Ni, "A Bio-inspired Asymmetric Double-Gate Ferroelectric FET for Emulating Astrocyte and Dendrite Dynamics in Neuromorphic Systems," arXiv:2504.14466 [cs.ET], April 2025.
+Z. Jiang, A. N. M. N. Islam, Z. Han, Z. Zhao, F. Müller, J. Duan, H. Mulaosmanovic, S. Dünkel, S. Beyer, S. Dutta, V. Narayanan, T. Kämpfe, S. G. Cardwell, F. Chance, A. Sengupta, and K. Ni, "A Bio-inspired Asymmetric Double-Gate Ferroelectric FET for Emulating Astrocyte and Dendrite Dynamics in Neuromorphic Systems," arXiv:2504.14466 [cs.ET], April 2025 (preprint, not yet peer-reviewed).
 [arXiv](https://arxiv.org/abs/2504.14466)
 
 Institutions: University of Notre Dame, Penn State, UT Dallas, Fraunhofer IPMS, GlobalFoundries, TU Braunschweig and Sandia National Laboratories.
