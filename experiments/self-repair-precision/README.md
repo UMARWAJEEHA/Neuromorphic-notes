@@ -51,3 +51,7 @@ Runs in under 10 seconds on a laptop and recreates `results.csv` and `self_repai
 - Repeat in a spiking network with STDP (BindsNET or snnTorch).
 - Add device variation to the stored weights and to the gain.
 - Implement the quantized column gain in my FPGA LIF neuron hardware.
+
+
+
+*Initial script developed with AI assistance; extensions, analysis and conclusions are my own.*
