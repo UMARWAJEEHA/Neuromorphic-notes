@@ -35,4 +35,4 @@ The goal of this repository is to:
 
 
 ### 2024
-- [SpikeExplorer: Hardware‑Oriented Design Space Exploration for Spiking Neural Networks on FPGA](papers/2024/spikexplorer-design-space-snn-fpga.md)
+- [SpikeExplorer: Hardware‑Oriented Design Space Exploration for Spiking Neural Networks on FPGA]((papers/2025/papers/2024/spikexplorer-design-space-snn-fpga.md-snn-fpga.md))
